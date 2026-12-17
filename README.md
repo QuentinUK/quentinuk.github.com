@@ -14,6 +14,8 @@ Can have parameters for the colours (to show colour names click on blank space) 
 
 [Hamlet (Prince of Denmark) by Shakespeare, with dynamic Act_Scene_Verse_Line numbering. All parts fully named.](https://quentinuk.github.io/hamlet.html)
 
+[A Hundred Thousand Billion Shakespearean Centos](https://quentinuk.github.io/shakespeare_centos.html)
+
 [Brancusi, Portrait of James Joyce. By SVG](https://quentinuk.github.io/spiral.html)
 
 [Haveth Childers Everywhere from Work in Progress by JAMES JOYCE](https://quentinuk.github.io/hce.html)
